@@ -1,0 +1,90 @@
+﻿ID;Kategoria;Nazwa_Uslugi;Jednostka;Obszar;Czas_Minuty;Stawka_Godzinowa_EUR;Cena_Robocizny_EUR;Opis
+svc_v11_1;Rohbau & Wandschlitze;Wandschlitz fräsen Ziegel / Poroton (bis 30 mm);m;elektro;6,0;45,0;4,50;"Sauberes Schlitzfräsen in Ziegel/Poroton; max. 12 cm Sammelschlitz bzw. 8 cm Stichschlitz."
+svc_v11_2;Rohbau & Wandschlitze;Wandschlitz fräsen Kalksandstein (KS);m;elektro;8,0;45,0;6,00;Schlitzfräsen in hartem Kalksandstein (KS) nach DIN 18015-3 inkl. Staubabsaugung.
+svc_v11_3;Rohbau & Wandschlitze;Wandschlitz fräsen Beton / Stahlbeton;m;elektro;11,0;45,0;8,25;Schlitzfräsen in Beton/Stahlbeton unter Beachtung der statischen Überdeckung & DIN 18015.
+svc_v11_4;Rohbau & Wandschlitze;Wandschlitz fräsen Porenbeton / Ziegel;m;elektro;4,5;45,0;3,38;Zügiges Schlitzfräsen in Porenbeton oder weichem Mauerwerk für UP-Leitungen.
+svc_v11_bruchstein;Rohbau & Wandschlitze;Wandschlitz fräsen Bruchstein / Ziegelstein;m;elektro;9,0;45,0;6,75;Schlitzfräsen in unregelmäßigem Bruchstein- oder Ziegelmauerwerk mit erhöhtem Werkzeugverschleiß.
+svc_v11_gemischt;Rohbau & Wandschlitze;Wandschlitz fräsen Gemischte Wand;m;elektro;9,5;45,0;7,12;Schlitzfräsen in wechselndem Wandaufbau (Mauerwerk, Beton, Ausbesserungen) inkl. Staubabsaugung.
+svc_v11_5;Rohbau & Wandschlitze;Deckenschlitz / Deckenkanal fräsen;m;elektro;10,0;45,0;7,50;Fräsen von Leitungs- oder Leerrohrführungen in Deckenflächen inkl. Absaugung.
+svc_v11_6;Rohbau & Wandschlitze;Schlitze ausstemmen & reinigen;m;elektro;4,0;45,0;3,00;Nachstemmen von Stegen, Entgraten und Reinigen der Wandschlitze vor Leitungseinzug.
+svc_v11_7;Rohbau & Wandschlitze;Kernbohrung / Wanddurchbruch Ø 32–50 mm (Ziegel);Stk.;elektro;18,0;45,0;13,50;Wanddurchbruch Ø 32–50 mm in Ziegelmauerwerk für Leitungen und Leerrohre.
+svc_v11_8;Rohbau & Wandschlitze;Kernbohrung / Wanddurchbruch Ø 32–50 mm (Beton);Stk.;elektro;30,0;45,0;22,50;Kernbohrung Ø 32–50 mm in Beton/Stahlbeton für Versorgungs- und Datenleitungen.
+svc_v11_9;Rohbau & Wandschlitze;Kernbohrung / Durchbruch Ø 65–100 mm (Ziegel);Stk.;elektro;25,0;45,0;18,75;Durchbruch Ø 65–100 mm in Ziegelwand für Leerrohrbündel, Lüftung oder Steigtrassen.
+svc_v11_10;Rohbau & Wandschlitze;Kernbohrung / Durchbruch Ø 65–100 mm (Beton);Stk.;elektro;40,0;45,0;30,00;Kernbohrung Ø 65–100 mm in Beton/Stahlbeton für Hausanschluss, Leerrohre oder Steigleitungen.
+svc_v11_11;Rohbau & Wandschlitze;Leerrohr M20 Unterputz verlegen;m;elektro;5,0;45,0;3,75;Unterputz-Verlegung von M20-Installationsrohr für austauschbare Leitungsführung.
+svc_v11_12;Rohbau & Wandschlitze;Leerrohr M25 Unterputz verlegen;m;elektro;5,5;45,0;4,12;Unterputz-Verlegung von M25-Leerrohr für Netzwerkkabel (Cat.6A/Cat.7) oder Leitungsreserve.
+svc_v11_13;Rohbau & Wandschlitze;Leerrohr M32 / M40 verlegen;m;elektro;7,0;45,0;5,25;Verlegung von M32/M40-Schutzrohr für Steigleitungen, Glasfaser oder Hauptzuleitungen.
+svc_v11_14;Rohbau & Wandschlitze;Gerätedose / UP-Dose setzen & eingipsen;Stk.;elektro;12,0;45,0;9,00;Setzen und Ausrichten von UP-Gerätedosen (46 mm) inkl. Eingipsen bzw. Befestigung.
+svc_v11_15;Rohbau & Wandschlitze;Tiefe UP-Dose (66 mm) setzen & eingipsen;Stk.;elektro;15,0;45,0;11,25;Setzen tiefer UP-Dosen (66 mm) mit Zusatzraum für Klemmen, Dimmer oder Smart-Aktoren.
+svc_v11_16;Rohbau & Wandschlitze;Abzweigdose / Verteilerdose UP/AP setzen;Stk.;elektro;18,0;45,0;13,50;Setzen einer UP- oder AP-Abzweigdose als Klemm- und Verteilerpunkt im Stromkreis.
+svc_v11_17;Kabel- & Leitungsverlegung;Leitung NYM-J 3x1,5 verlegen;m;elektro;3,5;45,0;2,62;Verlegen von NYM-J 3x1,5 mm² Mantelleitung (Beleuchtung & Schalter) nach DIN VDE 0100-520.
+svc_v11_18;Kabel- & Leitungsverlegung;Leitung NYM-J 3x2,5 verlegen;m;elektro;4,5;45,0;3,38;Verlegen von NYM-J 3x2,5 mm² Mantelleitung (Steckdosenkreise) Punkt-zu-Punkt.
+svc_v11_19;Kabel- & Leitungsverlegung;Leitung NYM-J 5x1,5 verlegen;m;elektro;4,0;45,0;3,00;Verlegen von NYM-J 5x1,5 mm² (Wechsel-/Kreuzschaltung, Rollladen oder getrennte Lichtkreise).
+svc_v11_20;Kabel- & Leitungsverlegung;Leitung NYM-J 5x2,5 verlegen;m;elektro;5,0;45,0;3,75;Verlegen von NYM-J 5x2,5 mm² (Herdanschluss 400V oder 3-phasige Verbraucher).
+svc_v11_21;Kabel- & Leitungsverlegung;Leitung NYM-J 5x4 verlegen;m;elektro;6,0;45,0;4,50;Verlegen von NYM-J 5x4 mm² für höhere Drehstromlasten bzw. Unterverteiler-Zuleitung.
+svc_v11_22;Kabel- & Leitungsverlegung;Leitung NYM-J 5x6 verlegen;m;elektro;7,0;45,0;5,25;Verlegen von NYM-J 5x6 mm² für Durchlauferhitzer, Wallbox (11 kW) oder UV-Zuleitung.
+svc_v11_23;Kabel- & Leitungsverlegung;Leitung NYM-J 5x10 verlegen;m;elektro;9,0;45,0;6,75;Verlegen von NYM-J 5x10 mm² für leistungsstarke Unterverteiler oder Wallbox (22 kW).
+svc_v11_24;Kabel- & Leitungsverlegung;Erdkabel NYY-J 3x2,5 verlegen;m;elektro;5,5;45,0;4,12;Verlegen von NYY-J 3x2,5 mm² Erdkabel für Außensteckdosen, Garten- oder Hofbeleuchtung.
+svc_v11_25;Kabel- & Leitungsverlegung;Erdkabel NYY-J 5x2,5 verlegen;m;elektro;6,5;45,0;4,88;Verlegen von NYY-J 5x2,5 mm² Erdkabel für Außenbereiche, Gartenhaus oder Garagenzuleitung.
+svc_v11_26;Kabel- & Leitungsverlegung;Erdkabel NYY-J 5x6 verlegen;m;elektro;8,5;45,0;6,38;Verlegen von NYY-J 5x6 mm² Erdkabel für Garage, Werkstatt oder Wallbox im Außenbereich.
+svc_v11_27;Kabel- & Leitungsverlegung;Erdkabel NYY-J 5x16 verlegen;m;elektro;12,0;45,0;9,00;Verlegen von NYY-J 5x16 mm² Erdkabel als Haupt-/Steigleitung oder Außen-Unterverteilung.
+svc_v11_28;Kabel- & Leitungsverlegung;Busleitung J-Y(St)Y 2x2x0,8 verlegen;m;elektro;4,0;45,0;3,00;Verlegen von abgeschirmter Bus-/Steuerleitung J-Y(St)Y 2x2x0,8 für Sprechanlage & Sensorik.
+svc_v11_29;Kabel- & Leitungsverlegung;KNX-Busleitung grün (YCYM 2x2x0,8) verlegen;m;elektro;4,5;45,0;3,38;Verlegen von grüner KNX-Busleitung (YCYM 2x2x0,8) für Smart-Home-Taster & Aktoren.
+svc_v11_30;Kabel- & Leitungsverlegung;Koaxialkabel Sat/TV verlegen;m;elektro;4,0;45,0;3,00;Verlegen von Sat-/TV-Koaxialkabel (75 Ohm, Schirmung ≥ 100 dB) ohne Knickbelastung.
+svc_v11_31;Kabel- & Leitungsverlegung;Kabelpritsche / Kabelrinne montieren;m;elektro;18,0;45,0;13,50;Montage von Kabelpritsche/Kabelrinne inkl. Wand-/Deckenauslegern für saubere Leitungsführung.
+svc_v11_32;Kabel- & Leitungsverlegung;Kabelkanal / Brüstungskanal montieren;m;elektro;15,0;45,0;11,25;Montage von Kunststoff-/Metall-Kabelkanal inkl. Formteilen für Aufputz- oder Büroinstallation.
+svc_v11_33;Schalter, Steckdosen & Licht;Schukosteckdose montieren & anklemmen;Stk.;elektro;12,0;45,0;9,00;Montage und Klemmanschluss einer Schukosteckdose 230V / 16A inkl. Ausrichtung im Rahmen.
+svc_v11_34;Schalter, Steckdosen & Licht;Doppel- / Mehrfachsteckdose montieren;Stk.;elektro;18,0;45,0;13,50;Montage und Verdrahtung einer 2-fach bzw. 3-fach Steckdosenkombination in UP-Dosen.
+svc_v11_35;Schalter, Steckdosen & Licht;Steckdose mit Klappdeckel / IP44 montieren;Stk.;elektro;14,0;45,0;10,50;Montage einer spritzwassergeschützten IP44-Steckdose mit Klappdeckel für Bad oder Außenbereich.
+svc_v11_36;Schalter, Steckdosen & Licht;Ausschalter / Serienschalter montieren;Stk.;elektro;12,0;45,0;9,00;Montage und Anschluss eines Aus- oder Serienschalters inkl. Wippe und Abdeckrahmen.
+svc_v11_37;Schalter, Steckdosen & Licht;Wechselschalter / Kreuzschalter montieren;Stk.;elektro;15,0;45,0;11,25;Montage und Verdrahtung von Wechsel- oder Kreuzschalter für Beleuchtung von mehreren Stellen.
+svc_v11_38;Schalter, Steckdosen & Licht;Taster / Jalousietaster montieren;Stk.;elektro;15,0;45,0;11,25;Montage eines Tasters oder verriegelten Jalousietasters für Licht-/Rollladensteuerung.
+svc_v11_39;Schalter, Steckdosen & Licht;Dimmer UP / Smart-Schalter einsetzen;Stk.;elektro;20,0;45,0;15,00;Einbau und Anschluss eines UP-Dimmers oder Smart-Schalters inkl. Grundfunktionstest.
+svc_v11_40;Schalter, Steckdosen & Licht;Deckenleuchte / Pendelleuchte montieren;Stk.;elektro;22,0;45,0;16,50;Montage und elektrischer Anschluss einer Decken- oder Pendelleuchte inkl. Zugentlastung.
+svc_v11_41;Schalter, Steckdosen & Licht;Einbaustrahler / LED-Spot montieren;Stk.;elektro;18,0;45,0;13,50;Einbau und Anschluss eines LED-Einbaustrahlers/Spots in Decke inkl. Trafo/Treiber-Prüfung.
+svc_v11_42;Schalter, Steckdosen & Licht;Wandleuchte innen / außen montieren;Stk.;elektro;20,0;45,0;15,00;Montage und Anschluss einer Wandleuchte im Innen- oder Außenbereich inkl. Abdichtung.
+svc_v11_43;Schalter, Steckdosen & Licht;LED-Profil / Lichtband verlegen & anschließen;m;elektro;12,0;45,0;9,00;Montage von Aluminium-LED-Profil und Lichtband inkl. Anschluss an Netzteil/Steuerung.
+svc_v11_44;Schalter, Steckdosen & Licht;Bewegungsmelder / Präsenzmelder montieren;Stk.;elektro;25,0;45,0;18,75;Montage und Ausrichtung eines Bewegungs- oder Präsenzmelders für Lichtautomatik.
+svc_v11_45;Schalter, Steckdosen & Licht;Außensteckdose / Gartenverteiler anschließen;Stk.;elektro;25,0;45,0;18,75;Montage und Anschluss einer witterungsbeständigen Außensteckdose oder Garten-Verteilerdose.
+svc_v11_46;Schalter, Steckdosen & Licht;Rollladenmotor / Rohrmotor einbauen & anschließen;Stk.;elektro;45,0;45,0;33,75;Einbau, Ausrichtung und Anschluss eines Rohrmotors im Rollladenkasten inkl. Endlagen-Test.
+svc_v11_47;Schalter, Steckdosen & Licht;CEE-Steckdose (16A / 32A) montieren;Stk.;elektro;30,0;45,0;22,50;Montage und 5-adriger Anschluss einer 3-phasigen CEE-Starkstromsteckdose (16A oder 32A).
+svc_v11_48;Sprechanlage, KNX & Smart Home;Türstation / Außenstelle montieren;Stk.;elektro;40,0;45,0;30,00;Montage der Außen-Türstation inkl. Wetterschutz und Bus-/Klingelanschluss.
+svc_v11_49;Sprechanlage, KNX & Smart Home;Innenstation / Video-Sprechstelle montieren;Stk.;elektro;30,0;45,0;22,50;Montage und Anschluss der Sprech-/Videostelle im Wohnbereich inkl. Ruf- und Türöffnertest.
+svc_v11_50;Sprechanlage, KNX & Smart Home;2-Draht-Bus Netzteil / Steuergerät einbauen;Stk.;elektro;35,0;45,0;26,25;Einbau des Bus-Netzteils / Steuergeräts auf Hutschiene im Verteiler inkl. Polaritätsprüfung.
+svc_v11_51;Sprechanlage, KNX & Smart Home;Türöffner / Motorschloss verdrahten;Stk.;elektro;35,0;45,0;26,25;Montage und Verdrahtung des elektrischen Türöffners bzw. Motorschlosses in der Zarge.
+svc_v11_52;Sprechanlage, KNX & Smart Home;KNX-Spannungsversorgung / Busankoppler setzen;Stk.;elektro;25,0;45,0;18,75;Setzen von KNX-Spannungsversorgung (640 mA) oder Busankoppler inkl. Bus-Spannungscheck.
+svc_v11_53;Sprechanlage, KNX & Smart Home;KNX-Schaltaktor einbauen & beschriften;Stk.;elektro;30,0;45,0;22,50;Einbau und Kanalbeschriftung eines KNX-Schaltaktors auf der Hutschiene im Verteiler.
+svc_v11_54;Sprechanlage, KNX & Smart Home;KNX-Jalousieaktor einbauen & beschriften;Stk.;elektro;30,0;45,0;22,50;Einbau und Kanalbeschriftung eines KNX-Jalousieaktors für Rollläden/Jalousien.
+svc_v11_55;Sprechanlage, KNX & Smart Home;KNX-Tastsensor / Raumcontroller montieren;Stk.;elektro;22,0;45,0;16,50;Montage und Anschluss eines KNX-Tastsensors/Raumcontrollers an der Busleitung.
+svc_v11_56;Sprechanlage, KNX & Smart Home;KNX-Präsenz- / Wettersensor montieren;Stk.;elektro;30,0;45,0;22,50;Montage und Anschluss eines KNX-Präsenz- oder Wettersensors (Decke/Fassade).
+svc_v11_57;Sprechanlage, KNX & Smart Home;KNX-IP-Schnittstelle / Gateway einbinden;Stk.;elektro;25,0;45,0;18,75;Einbau und Netzwerkanbindung einer KNX-IP-Schnittstelle bzw. eines Gateways.
+svc_v11_58;Sprechanlage, KNX & Smart Home;KNX-ETS Grundparametrierung & Bus-Test;Std.;elektro;60,0;45,0;45,00;Grundadressierung, Gruppenadressen und Funktionstest der KNX-Komponenten nach Aufwand.
+svc_v11_59;Sprechanlage, KNX & Smart Home;Smart-Home-Relais / Funkaktor in UP-Dose;Stk.;elektro;18,0;45,0;13,50;Einbau eines UP-Funk-/Smart-Aktors in tiefer Dose inkl. Grundfunktionstest.
+svc_v11_60;Sprechanlage, KNX & Smart Home;Klingeltaster / Gong / Türkontakt anschließen;Stk.;elektro;20,0;45,0;15,00;Montage und Anschluss von Klingeltaster, Signal-Gong oder Magnet-Türkontakt.
+svc_v11_61;Sprechanlage, KNX & Smart Home;Funktionsprüfung Gegensprechanlage;Psch.;elektro;25,0;45,0;18,75;Abschließende Funktions-, Sprach-/Bild- und Türöffnerprüfung der Sprechanlage.
+svc_v11_62;Unterverteilung & Zählerplatz;Unterverteilung / Kleinverteiler AP/UP setzen;Stk.;elektro;45,0;45,0;33,75;Setzen und Ausrichten eines AP/UP-Kleinverteilers (inkl. N/PE-Klemmschienen).
+svc_v11_63;Unterverteilung & Zählerplatz;Hutschienen-Reihenklemmen / PE-N-Schiene setzen;Stk.;elektro;15,0;45,0;11,25;Montage von Hutschienen-Reihenklemmen oder zusätzlicher PE-/N-Schiene im Verteiler.
+svc_v11_64;Unterverteilung & Zählerplatz;Leitungsschutzschalter / FI-Schalter einrasten;Stk.;elektro;10,0;45,0;7,50;Einrasten von LS-Schaltern (B10/B16/B25) oder RCD/FI-Schutzschaltern auf Hutschiene.
+svc_v11_65;Unterverteilung & Zählerplatz;Überspannungsschutz / Lastschalter einbauen;Stk.;elektro;20,0;45,0;15,00;Einbau von Haupt-/Lastschalter oder Überspannungsschutz (SPD Typ 1+2) im Verteiler.
+svc_v11_66;Unterverteilung & Zählerplatz;Adern in Verteilung sauber ablängen & ordnen;Std.;elektro;60,0;45,0;45,00;Sauberes Ablängen, Bündeln und Kennzeichnen der ankommenden Leitungen in der Verteilung.
+svc_v11_67;Unterverteilung & Zählerplatz;Verteilungsplan / Stromkreisliste erstellen;Psch.;elektro;30,0;45,0;22,50;Erstellung von Stromkreisliste, FI-Zuordnung und Beschriftungsplan für die Unterverteilung.
+svc_v11_68;Unterverteilung & Zählerplatz;Potentialausgleichsschiene (PAS) montieren;Stk.;elektro;25,0;45,0;18,75;Montage der Hauptpotentialausgleichsschiene (PAS) nach DIN VDE 0100-410/-540.
+svc_v11_69;Unterverteilung & Zählerplatz;Potentialausgleichsleitung 10 mm² verlegen;m;elektro;6,0;45,0;4,50;Verlegen von Potentialausgleichsleitung 10 mm² zu Wasser-/Heizungs-/Gas- bzw. Metallteilen.
+svc_v11_70;Unterverteilung & Zählerplatz;Durchlauferhitzer- / Wallbox-Leitung 5x6 verlegen;m;elektro;7,0;45,0;5,25;Verlegen von 5x6 mm² Zuleitung für Durchlauferhitzer oder Ladeeinrichtung/Wallbox.
+svc_v11_71;Unterverteilung & Zählerplatz;Sichtprüfung & Dokumentation (Vorbereitung);Std.;elektro;60,0;45,0;45,00;Dokumentation der verlegten Leitungen, Trassen und Kennzeichnungen für Übergabe/Prüfung.
+svc_v11_72;IT, LAN, WLAN, Kameras & RACK;Netzwerkkabel Cat.6A S/FTP verlegen;m;it;4,0;85,0;5,67;Verlegen von geschirmtem Cat.6A S/FTP-Verlegekabel (10 GbE) mit ausreichend Biegeradius.
+svc_v11_73;IT, LAN, WLAN, Kameras & RACK;Netzwerkkabel Cat.7 Duplex verlegen;m;it;5,0;85,0;7,08;Verlegen von Cat.7 Duplex-Verlegekabel (2× RJ45-Reserve) im Leerrohr oder auf Trasse.
+svc_v11_74;IT, LAN, WLAN, Kameras & RACK;Glasfaser-Leitung (LWL) verlegen;m;it;6,0;85,0;8,50;Zug- und knickfreie Verlegung von LWL-Glasfaserkabel (OS2/OM4) zwischen Gebäuden/Verteilern.
+svc_v11_75;IT, LAN, WLAN, Kameras & RACK;Datendose / Netzwerkdose RJ45 (1-fach/2-fach) auflegen;Stk.;it;22,0;85,0;31,17;Auflegen und Beschriften einer Cat.6A RJ45-Datendose (1-fach oder 2-fach) nach T568B.
+svc_v11_76;IT, LAN, WLAN, Kameras & RACK;WLAN Access Point (Decke/Wand) montieren;Stk.;it;25,0;85,0;35,42;Montage eines WLAN Access Points an Decke oder Wand inkl. PoE-Zuleitungsanschluss.
+svc_v11_77;IT, LAN, WLAN, Kameras & RACK;WLAN-Ausleuchtung & Kanaloptimierung;Std.;it;60,0;85,0;85,00;Funkfeldprüfung, AP-Platzierung und Kanal-/Sendeleistungsoptimierung vor Ort.
+svc_v11_78;IT, LAN, WLAN, Kameras & RACK;IP-Kamera innen montieren & anschließen;Stk.;it;30,0;85,0;42,50;Montage einer Innen-IP-Kamera inkl. PoE-Anschluss und Ausrichtung des Sichtfelds.
+svc_v11_79;IT, LAN, WLAN, Kameras & RACK;IP-Kamera außen (PoE) montieren & ausrichten;Stk.;it;40,0;85,0;56,67;Witterungsfeste Montage einer Außen-PoE-Kamera inkl. Abdichtung und Blickwinkel-Justage.
+svc_v11_80;IT, LAN, WLAN, Kameras & RACK;NVR / Rekorder aufbauen & einrichten;Stk.;it;45,0;85,0;63,75;Aufbau und Grundkonfiguration eines Netzwerk-Videorekorders (NVR) inkl. Speichertest.
+svc_v11_81;IT, LAN, WLAN, Kameras & RACK;"Netzwerkschrank / RACK (10""/19"") aufbauen";Stk.;it;60,0;85,0;85,00;"Aufbau und Ausrichtung eines 10""- oder 19""-Netzwerkschranks inkl. Belüftung/Erdungsvorbereitung."
+svc_v11_82;IT, LAN, WLAN, Kameras & RACK;Patchfeld (24-Port) montieren & Ports auflegen;Stk.;it;75,0;85,0;106,25;Montage eines 24-Port-Patchfelds im RACK inkl. Auflegen und Nummerieren der Verlegekabel.
+svc_v11_83;IT, LAN, WLAN, Kameras & RACK;PoE-Switch / Router / Firewall einbauen;Stk.;it;35,0;85,0;49,58;Einbau und Verkabelung von Switch, Router oder Firewall im Netzwerkschrank/Verteiler.
+svc_v11_84;IT, LAN, WLAN, Kameras & RACK;Kabelmanagement / Rangierpanel / USV einbauen;Stk.;it;25,0;85,0;35,42;Einbau von Kabelrangierpanel, Bürstenleiste oder USV inkl. sauberer Patchführung.
+svc_v11_85;IT, LAN, WLAN, Kameras & RACK;Netzwerkmessung / Protokollierung je Port;Stk.;it;8,0;85,0;11,33;Durchgangs-/Wiremap-Test und Port-Protokollierung je Netzwerkanschluss.
+svc_v11_86;IT, LAN, WLAN, Kameras & RACK;VPN / VLAN / Netzwerk-Inbetriebnahme;Std.;it;60,0;85,0;85,00;Konfiguration von VLANs, WLAN-SSIDs, Firewall-/VPN-Zugängen und Funktionstest.
+svc_v11_87;IT, LAN, WLAN, Kameras & RACK;IT-Support / Fehlersuche vor Ort;Std.;it;60,0;85,0;85,00;Diagnose, Störungsbehebung und Support an Netzwerk-, Server- oder Endgeräten vor Ort.
