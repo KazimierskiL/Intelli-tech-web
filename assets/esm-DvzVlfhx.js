@@ -1,0 +1,2 @@
+const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["./web-D4jirI2y.js","./index-DH9OHyAr.js","./rolldown-runtime-BLXQ4ufn.js","./index-D9YxHUmu.css"])))=>i.map(i=>d[i]);
+import{T as e,j as t}from"./index-DH9OHyAr.js";var n=t(`Share`,{web:()=>e(()=>import(`./web-D4jirI2y.js`).then(e=>new e.ShareWeb),__vite__mapDeps([0,1,2,3]),import.meta.url)});export{n as Share};
